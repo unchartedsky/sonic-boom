@@ -1,4 +1,4 @@
-FROM kong:3.9.4-ubuntu
+FROM kong:3.9.5-ubuntu
 
 ARG TARGETOS
 ARG TARGETARCH

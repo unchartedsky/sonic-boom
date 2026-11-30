@@ -1,7 +1,7 @@
 # sonic-boom-lua — Kong 네이티브 Lua 플러그인 전용 이미지.
 # Go판 Dockerfile과 같은 베이스(kong:3.9.4-ubuntu). 바이너리 빌드 단계 없이
 # Lua 소스·nginx include 지시문만 굽는다. 선언형 config는 배포 시점 몫(mount/env).
-FROM kong:3.9.4-ubuntu
+FROM kong:3.9.5-ubuntu
 
 ARG TARGETOS
 ARG TARGETARCH
